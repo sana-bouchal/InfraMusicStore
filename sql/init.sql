@@ -85,8 +85,7 @@ CREATE TABLE IF NOT EXISTS Customer (
     PRIMARY KEY (CustomerId),
     FOREIGN KEY (SupportRepId) REFERENCES Employee (EmployeeId) 
     ON DELETE NO ACTION ON UPDATE NO ACTION
-
-    -- Suite du fichier init.sql pour respecter totalement la Page 3
+);
 
 CREATE TABLE IF NOT EXISTS Invoice (
     InvoiceId INT NOT NULL AUTO_INCREMENT,
